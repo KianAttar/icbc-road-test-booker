@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -r \"API\\\\|KEY\\\\|TOKEN\\\\|PASSWORD\\\\|SECRET\\\\|CREDENTIAL\" /Users/hassan/macos_backup/projects/icbc_road_test_booker --include=*.py --include=*.json)"
+    ]
+  }
+}
